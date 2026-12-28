@@ -1,0 +1,8 @@
+[book]
+authors = ["Bryan Chin"]
+language = "en"
+src = "src"
+title = "UCSD CSE29 Fall 2027"
+
+[output.html.playground]
+runnable = false
