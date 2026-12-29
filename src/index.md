@@ -1,20 +1,5 @@
-```
-$ ssh cse29.ucsd.edu
-Password:
 
-   ___________ ______ ___   ____
-  / ____/ ___// ____/|__ \ / __ \
- / /    \__ \/ __/   __/ // /_/ /
-/ /___ ___/ / /___  / __/ \__, /
-\____//____/_____/ /____//____/
-
-$ ./letsgo
-Initalizating I/O...
-Making Memories...
-Setting up HTTP server...
-Checking password hashes....
-Reticulating splines...
-````
+![cse 29 punchcard](./punch-card.png "Punch Card")
 
 # UCSD CSE29 FA26 Syllabus and Logistics
 
@@ -36,6 +21,8 @@ better!
   - Free: [MIT Missing Semester](https://missing.csail.mit.edu/)
   - Not free but pretty cheap: [Julia Evans Zines](https://wizardzines.com/), especially [The Pocket Guide to Debugging](https://wizardzines.com/zines/debugging-guide/)
 - Reference Sheets: [Google Doc](https://docs.google.com/document/d/1LbkMiVf9-d0Z21Xok-SUiLKItvoMmdYS0ADqMC_fsTI/edit?usp=sharing)
+- Feature your Pet by filling out [Pet of the Day Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSc_yCd2VbSFQib-ZSSkkpjZ0J3kb5cH4cVo5daLVg2EUpW-Bg/viewform?usp=header):w
+
 
 # Office Hours Calendar
 <iframe src="https://calendar.google.com/calendar/embed?src=c_cc49c7686a3245f1851e3dfcee81cbb135fe307c811a5f854e3df8a2679b4351%40group.calendar.google.com&ctz=America%2FLos_Angeles" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
@@ -278,7 +265,7 @@ view of other students_. Because of this, you are responsible for a fragment of
 the attention of everyone in a cone of space behind you. With this in mind,
 the policy for lecture is that _if you use a device, you must have
 lecture-related content onscreen_. There is even [research that
-shows](https://www.sciencedirect.com/science/article/pii/S0360131520301007)
+shows](https://pmc.ncbi.nlm.nih.gov/articles/PMC5648953/)
 that the content of screens in the classroom, even quite far away, can have a
 detrimental effect on learning. If you cannot resist checking social media,
 playing a game, or doing other off-topic tasks during lecture, sit in the back
