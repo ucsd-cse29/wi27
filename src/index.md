@@ -48,7 +48,6 @@ better!
     - Tuesday
       - [Slides](https://drive.google.com/file/d/1rZ1EbXxAc82tQDm3AStJXEsGsrxiTh8Y/view?usp=drive_link)
       - [Slides Post Lecture]()
-      - Code: [bits.c](lec/01-05/bits.c), [bits.c](lec/01-05/bits.c)
       - Code: [bits.c](lec/01-05/bits.c), [hello.c](lec/01-05/hello.c)
 
 <!--
