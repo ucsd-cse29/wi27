@@ -46,9 +46,10 @@ better!
 - **Week 1 – Welcome, Strings and Bitwise Representations**
   - **Lecture Materials**
     - Tuesday
-      - [Slides](lec/01-05-welcome/lecture.pdf)
-      - [Slides Annotated]()
-      - Code: [bits.c](lec/01-05-welcome/bits.c), [hello.c](lec/01-05-welcome/hello.c)
+      - [Slides](https://drive.google.com/file/d/1rZ1EbXxAc82tQDm3AStJXEsGsrxiTh8Y/view?usp=drive_link)
+      - [Slides Post Lecture]()
+      - Code: [bits.c](lec/01-05/bits.c), [bits.c](lec/01-05/bits.c)
+      - Code: [bits.c](lec/01-05/bits.c), [hello.c](lec/01-05/hello.c)
 
 <!--
 # Course Components
