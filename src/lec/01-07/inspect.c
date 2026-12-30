@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <string.h>
+
+void inspect(char s[]) {
+    int index = 0;
+    printf("%s, length %ld:\n", s, strlen(s));
+    while(s[index] != 0) {
+        char current = s[index];
+        printf(" %c (%03hhu %02hhx)\n", current, current, current);
+        index += 1;
+    }
+    printf("\n");
+}
+
+int main() {
+    char s1[] = "José";
+    char s2[] = "(ピカチュウ)";  // pikachu
+    char s3[] = "(\u{1f980})";   // crab
+    inspect(s1);
+    inspect(s2);
+    inspect(s3);
+}
