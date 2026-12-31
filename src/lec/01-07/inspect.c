@@ -6,7 +6,7 @@ void inspect(char s[]) {
     printf("%s, length %ld:\n", s, strlen(s));
     while(s[index] != 0) {
         char current = s[index];
-        printf(" %c (%03hhu %08hhb)\n", current, current, current);
+        printf(" %c (%03hhu 0b%08hhb)\n", current, current, current);
         index += 1;
     }
     printf("\n");
