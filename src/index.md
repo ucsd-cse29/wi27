@@ -21,7 +21,7 @@ better!
   - Free: [MIT Missing Semester](https://missing.csail.mit.edu/)
   - Not free but pretty cheap: [Julia Evans Zines](https://wizardzines.com/), especially [The Pocket Guide to Debugging](https://wizardzines.com/zines/debugging-guide/)
 - Reference Sheets: [Google Doc](https://docs.google.com/document/d/1LbkMiVf9-d0Z21Xok-SUiLKItvoMmdYS0ADqMC_fsTI/edit?usp=sharing)
-- Feature your Pet by filling out [Pet of the Day Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSc_yCd2VbSFQib-ZSSkkpjZ0J3kb5cH4cVo5daLVg2EUpW-Bg/viewform?usp=header):w
+- Feature your Pet by filling out [Pet of the Day Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSc_yCd2VbSFQib-ZSSkkpjZ0J3kb5cH4cVo5daLVg2EUpW-Bg/viewform?usp=header)
 
 
 # Office Hours Calendar
