@@ -1,17 +1,7 @@
 #include <stdio.h>
 
+#include <string.h>
 void uppercase(char str[]) {
-
-
-
-
-
-
-
-
-
-
-
 }
 
 void inspect(char str[]) {
@@ -36,6 +26,6 @@ int main() {
     inspect(message);
 
     // After this call, message should contain "HELLO!"
-    uppercase(message);
-    printf("After uppercase: %s\n", message);
+#    uppercase(message);
+#    printf("After uppercase: %s\n", message);
 }
