@@ -2,7 +2,7 @@
 authors = ["Bryan Chin"]
 language = "en"
 src = "src"
-title = "UCSD CSE29 Fall 2027"
+title = "UCSD CSE29 Winter 2027"
 
 [output.html.playground]
 runnable = false

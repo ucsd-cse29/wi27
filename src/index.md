@@ -1,7 +1,7 @@
 
 ![cse 29 punchcard](./punch-card.png "Punch Card")
 
-# UCSD CSE29 FA26 Syllabus and Logistics
+# UCSD CSE29 WI27 Syllabus and Logistics
 
 [Bryan Chin](https://cseweb.ucsd.edu/~b5chin) (Instructor)
 
